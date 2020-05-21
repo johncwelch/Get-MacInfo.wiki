@@ -16,41 +16,42 @@ Right now, it's basic. You run it with or without input parameters, (those have 
 
 (yes, I know some of it is redundant. One day it might not be.)
 
-* `macOSBuildLabEx`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Darwin Kernel Version`
-* `macOSCurrentVersion`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`macOS Version`
-* `macOSCurrentBuildNumber`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`macOS Build Number`
-* `macOSProductName`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`macOS Product Name`
-* `macOSDarwinVersion`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`macOS Darwin Version`
-* `EFIVersion`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`EFI Version`
-* `SMCVersion`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SMC Version`
-* `HardwareSerialNumber`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Computer serial number`
-* `HardwareUUID`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Computer UUID`
-* `HardwareModelName`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Computer Model Name`
-* `HardwareModelID`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Computer Model Name and Number`
-* `CPUArchitecture`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`The bit architecture of the CPU. This will probably always be x86_64 barring a move to ARM`
-* `CPUName`                      
-* `CPUSpeed`
-* `CPUCount`
-* `CPUCoreCount`
-* `CPUL2CacheSize`
-* `CPUBrandString`
-* `L3CacheSize`
-* `RAMAmount`
-* `AppMemoryUsedGB`
-* `VMPageFile`
-* `VMSwapInUseGB`
-* `BootDevice`
-* `FileVaultStatus`
-* `EFICurrentLanguage`
-* `DSTStatus`
-* `TimeZone`
-* `UTCOffset`
-* `DNSHostName`
-* `LocalHostName`
-* `NetworkServiceList`
-* `CurrentUserName`
-* `CurrentUserUID`
-* `CurrentDateTime`
-* `LastBootDateTime`
-* `Uptime`
-
+|Key|Value|Source|
+|---|-----|------|
+|macOSBuildLabEx|Darwin Kernel Version|uname|
+|macOSCurrentVersion|macOS Version|sw-ver|
+|macOSCurrentBuildNumber|macOS Build Number|sw-ver|
+|macOSProductName|macOS Product Name|sw-ver|
+|macOSDarwinVersion|macOS Darwin Version|uname|
+|EFIVersion|EFI Version|system_profiler|
+|SMCVersion|SMC Version|system_profiler|
+|HardwareSerialNumber|Computer serial number|system_profiler|
+|HardwareUUID|Computer UUID|system_profiler|
+|HardwareModelName|Computer Model Name|system_profiler|
+|HardwareModelID|Computer Model Name and Number|system_profiler|
+|CPUArchitecture|The bit architecture of the CPU.|uname|
+|CPUName|CPU Family Name|system_profiler|
+|CPUSpeed|CPU Reported Speed in GHz|system_profiler|
+|CPUCount|Number of Physical CPUs|system_profiler|
+|CPUCoreCount|Number of Cores in CPU(s)|system_profiler|
+|CPUL2CacheSize|CPU L2 Cache Size|system_profiler|
+|CPUBrandString|"Official" Name of the CPU|sysctl|
+|L3CacheSize|CPU L3 Cache size|system_profiler|
+|RAMAmount|Amount of Physical RAM installed|system_profiler|
+|AppMemoryUsedGB|Application Memory in use|sysctl|
+|VMPageFile|Location of the swap files|sysctl|
+|VMSwapInUseGB|Amount of Swap in use|sysctl|
+|BootDevice|The physical boot device|bless|
+|FileVaultStatus|Is FileVault Enabled|fdesetup|
+|EFICurrentLanguage|Language computer is set to|Get-Culture|
+|DSTStatus|Is DST in use|Get-Date|
+|TimeZone|Current Time Zone|Get-TimeZone|
+|UTCOffset|Offset of current time zone from UTC|Get-TimeZone|
+|DNSHostName|DNS Host Name of Computer|scutil|
+|LocalHostName|Local Host Name of Computer|scutil|
+|NetworkServiceList|Current Network Services (NOT PORTS)|networksetup|
+|CurrentUserName|Active Short User Name|AppleScript|
+|CurrentUserUID|Active User ID|AppleScript|
+|CurrentDateTime|Current computer date & time|Get-Date|
+|LastBootDateTime|Date of last boot|who|
+|Uptime|Uptime|Get-Uptime|
