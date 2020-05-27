@@ -55,3 +55,11 @@ Right now, it's basic. You run it with or without input parameters, (those have 
 |CurrentDateTime|Current computer date & time|Get-Date|
 |LastBootDateTime|Date of last boot|who|
 |Uptime|Uptime|Get-Uptime|
+
+## Syntax
+There's a few variations. To get everything, just use Get-MacInfo without any parameters. To choose a parameter, you have two methods:
+
+1. Get-MacInfo comma-delimited string of key names
+2. Get-MacInfo -keys comma-delimited string of key names
+
+So it's pretty simple. 
