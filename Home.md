@@ -12,6 +12,10 @@ The idea here is to, as makes sense, replicate the "Get-ComputerInfo" module tha
 
 Right now, it's basic. You run it with or without input parameters, (those have to match the keys in the hashtable). If you run with no parameters, you get everything. If you run with one or more parameters, you get those. There's no "all", that's just no parameters. There's some comment-based help, so "Get-Help Get-MacInfo" will get you something. Not sure yet how useful it is, powershell help is a bit odd still.
 
+## Important Warning(s)
+This checks to see if its running under macOS. If it isn't, it fusses at you and exits
+This was built under the 7.1 preview, so it should work under version 7. I've not tested it under 6. You've been warned
+
 ## Current Key List
 
 (yes, I know some of it is redundant. One day it might not be.)
