@@ -47,6 +47,7 @@ Right now, it's basic. You run it with or without input parameters, (those have 
 |VMSwapInUseGB|Amount of Swap in use|sysctl|
 |BootDevice|The physical boot device|bless|
 |FileVaultStatus|Is FileVault Enabled|fdesetup|
+|SIPStatus|Is SIP enabled|csrutil|
 |EFICurrentLanguage|Language computer is set to|Get-Culture|
 |DSTStatus|Is DST in use|Get-Date|
 |TimeZone|Current Time Zone|Get-TimeZone|
